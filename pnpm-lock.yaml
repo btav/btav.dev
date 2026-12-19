@@ -18,8 +18,8 @@ importers:
         specifier: ^3.7.6
         version: 3.7.6
       '@iconify-json/tabler':
-        specifier: ^1.2.47
-        version: 1.2.47
+        specifier: ^1.2.52
+        version: 1.2.52
       astro:
         specifier: ^7.5.1
         version: 7.5.1(@types/node@26.6.6)(yaml@2.9.1)
@@ -279,8 +279,8 @@ packages:
   '@expressive-code/plugin-text-markers@0.44.0':
     resolution: {integrity: sha512-0/m3A5b+lz2upyNq+wzZ1S69HRoJmyFs5LsR42lVZ9pmGRlBiSBYQpvqlji4DBj1+Riamxc0AvcCr5kuzOQeWA==}
 
-  '@iconify-json/tabler@1.2.47':
-    resolution: {integrity: sha512-WwdoigbGoDtA6BBSSprYMVOMZIBqAGfDAqc64d2Vzl6iln/F6Rvcto6gQJ8K5pjEiSDlRnwYIUcDSa9+c2SXNw==}
+  '@iconify-json/tabler@1.2.52':
+    resolution: {integrity: sha512-d+9+aYVvhouVwY3B8muyaIGKVgdIiqWpm8FlVfhfaIkKsZPQ6ugxKle6hnIsWlwnD//Soi49Y7eORRJ2NgumYA==}
 
   '@iconify/tools@5.0.14':
     resolution: {integrity: sha512-wJ4ZE3/HZh2iBqLwG+8FOMHe7CMJAJqwSXZSpPwMdj1gZM3Z4t2hbQMVw4Vm45oQ985qn0g89PUIcDEdKTheBA==}
@@ -1806,7 +1806,7 @@ snapshots:
     dependencies:
       '@expressive-code/core': 0.44.0
 
-  '@iconify-json/tabler@1.2.47':
+  '@iconify-json/tabler@1.2.52':
     dependencies:
       '@iconify/types': 2.0.0
 
